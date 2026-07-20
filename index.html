@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Radio That Saved A Moment</title>
+
+<!-- Two typefaces carrying the whole personality of the piece:
+     VT323   -> the radio's own digital/CRT readout voice
+     Special Elite -> the typewriter voice of the notebook & narration -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Special+Elite&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain overlay sits above everything, all scenes included -->
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<audio id="music" src="music.mp3" preload="auto"></audio>
+
+<main id="stage">
+
+  <!-- ============ SCENE 0 : the radio waiting in the dark ============ -->
+  <section class="scene" id="scene-intro" data-active="true">
+    <div class="static-noise" id="intro-static"></div>
+
+    <div class="radio-wrap">
+      <div class="radio-glow"></div>
+      <div class="radio-rings" id="radio-rings"><span></span><span></span><span></span></div>
+      <div class="radio" id="radio">
+        <div class="radio-antenna"></div>
+        <div class="radio-body">
+          <div class="radio-screen">
+            <div class="scanlines"></div>
+            <div class="screen-flicker"></div>
+            <div class="screen-lines" id="screen-lines"></div>
+          </div>
+          <div class="radio-speaker">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="radio-controls">
+            <div class="knob" id="knob-1"></div>
+            <div class="knob" id="knob-2"></div>
+            <div class="led" id="radio-led"></div>
+          </div>
+          <div class="radio-dial-strip">
+            <div class="dial-needle" id="dial-needle"></div>
+          </div>
+        </div>
+        <div class="radio-legs"><span></span><span></span></div>
+      </div>
+    </div>
+
+    <button class="tune-btn" id="tune-btn" hidden>TUNE IN</button>
+  </section>
+
+  <!-- ============ SCENE 1 : stations flicker by, memory begins ============ -->
+  <section class="scene" id="scene-stations">
+    <div class="static-noise" id="stations-static"></div>
+    <div class="soundwave" id="soundwave">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+    <div class="station-card" id="station-card">
+      <div class="station-label" id="station-label"></div>
+      <div class="station-line" id="station-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 2 : the old room, the notebook ============ -->
+  <section class="scene" id="scene-room">
+    <div class="room">
+      <div class="room-radio-silhouette"></div>
+      <div class="lamp">
+        <div class="lamp-glow"></div>
+        <div class="lamp-shade"></div>
+        <div class="lamp-stem"></div>
+        <div class="lamp-base"></div>
+      </div>
+      <div class="desk"></div>
+      <div class="notebook" id="notebook">
+        <div class="notebook-page">
+          <div class="notebook-heading">PERSONAL NOTES</div>
+          <div class="notebook-line thin"></div>
+          <div class="notebook-subject" id="nb-subject"></div>
+          <div class="notebook-line thin"></div>
+          <div class="notebook-observations" id="nb-observations"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 3 : final transmission ============ -->
+  <section class="scene" id="scene-final">
+    <div class="static-noise" id="final-static"></div>
+    <div class="final-text" id="final-text"></div>
+  </section>
+
+  <!-- ============ SCENE 4 : signal lost ============ -->
+  <section class="scene" id="scene-end">
+    <div class="end-radio" id="end-radio"></div>
+    <div class="end-text" id="end-text">SIGNAL LOST</div>
+    <div class="end-subtext" id="end-subtext">Until the next transmission...</div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
